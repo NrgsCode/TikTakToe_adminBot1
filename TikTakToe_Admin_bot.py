@@ -11,8 +11,8 @@ logging.basicConfig(
 )
 
 # اطلاعات ربات و کانال - استفاده از متغیرهای محیطی Railway
-BOT_TOKEN = os.environ.get('BOT_TOKEN', "8540693401:AAEWql24Uo4tBDvD-ar76WcnHotHi0YlQGY")
-CHANNEL_ID = os.environ.get('CHANNEL_ID', "@TikTakToe_admin")
+BOT_TOKEN = os.environ.get('BOT_TOKEN', "yourTOKEN")
+CHANNEL_ID = os.environ.get('CHANNEL_ID', "@channelID")
 
 # دیکشنری برای ذخیره وضعیت کاربران
 user_states = {}
